@@ -1,11 +1,11 @@
 {
   "id": "theme-prime",
   "name": "Prime",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Prime: tema oscuro inspirado en la app de Amazon Prime Video (azul medianoche profundo #050A14, acentos azul Prime #0066CC y cian luminoso #00A8E1, botones blancos de alto contraste, foco cian y logotipo kino con sonrisa Prime). No oficial. / Prime: dark theme inspired by the Amazon Prime Video app (deep midnight blue #050A14, Prime blue #0066CC & luminous cyan #00A8E1 accents, high-contrast crisp cards, cyan focus rim and kino smile-arrow wordmark). Unofficial.",
+  "description": "Prime: tema azul medianoche profundo inspirado en Prime Video con acentos cian #00A8E1, bordes luminosos y logotipo kino con sonrisa Prime. No oficial. / Prime: deep midnight blue theme inspired by Prime Video with #00A8E1 cyan accents, glowing rims and kino smile logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -86,14 +86,6 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
-        "colors.accent": {
-          "swatches": [
-            "#0066CC",
-            "#006EA8",
-            "#0A66C2",
-            "#005E9E"
-          ]
-        },
         "shape.cardRadius": {
           "min": 4,
           "max": 16
@@ -252,6 +244,17 @@
               "alpha": 0.45
             }
           },
+          "focus": {
+            "stroke": {
+              "width": 2,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#00A8E1",
+              "radius": 14,
+              "alpha": 0.45
+            }
+          },
           "hero": {
             "stroke": {
               "width": 1,
@@ -333,25 +336,33 @@
       "logo": {
         "wordmark": {
           "size": [
-            226,
+            190,
             84
           ],
           "paths": [
             {
-              "d": "M 14 12 H 24 V 35 L 38 24 H 49 L 33 37 L 50 54 H 38 L 24 40 V 54 H 14 Z M 56 24 H 66 V 54 H 56 Z",
+              "d": "M 16 12 H 27 V 34 L 42 22 H 55 L 38 36 L 56 54 H 43 L 27 38 V 54 H 16 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 78 54 V 24 H 88 V 28 Q 93 23 100 23 Q 112 23 112 36 V 54 H 102 V 37 Q 102 31 95 31 Q 88 31 88 38 V 54 Z M 138 23.5 Q 153.5 23.5 153.5 39 Q 153.5 54.5 138 54.5 Q 122.5 54.5 122.5 39 Q 122.5 23.5 138 23.5 Z M 138 31.5 Q 130.5 31.5 130.5 39 Q 130.5 46.5 138 46.5 Q 145.5 46.5 145.5 39 Q 145.5 31.5 138 31.5 Z",
+              "d": "M 63 22 H 74 V 54 H 63 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 61 10.5 Q 66 10.5 66 15.5 Q 66 20.5 61 20.5 Q 56 20.5 56 15.5 Q 56 10.5 61 10.5 Z M 24 60 Q 84 76 141 61 L 134 57 L 149 58 L 142 71 L 140 65 Q 84 82 22 63 Z",
+              "d": "M 68.5 10.5 Q 74.5 10.5 74.5 15.5 Q 74.5 20.5 68.5 20.5 Q 62.5 20.5 62.5 15.5 Q 62.5 10.5 68.5 10.5 Z",
               "fill": "#00A8E1"
             },
             {
-              "d": "M 176 22 H 204 Q 214 22 214 32 V 44 Q 214 54 204 54 H 176 Q 166 54 166 44 V 32 Q 166 22 176 22 Z M 184 30 V 46 L 199 38 Z",
-              "fill": "#1A98FF"
+              "d": "M 84 54 V 22 H 94.5 V 26.5 Q 99.5 21 108 21 Q 122 21 122 35.5 V 54 H 111 V 37 Q 111 30 103 30 Q 95 30 95 37.5 V 54 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 151 21 Q 171 21 171 38 Q 171 55 151 55 Q 131 55 131 38 Q 131 21 151 21 Z M 151 29.5 Q 141.5 29.5 141.5 38 Q 141.5 46.5 151 46.5 Q 160.5 46.5 160.5 38 Q 160.5 29.5 151 29.5 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 22 60 Q 92 78 158 61 L 151 56.5 Q 163 56.5 169 59 Q 164 67 159 73 L 158 66 Q 92 85 20 63 Z",
+              "fill": "#00A8E1"
             }
           ]
         },
@@ -362,11 +373,11 @@
           ],
           "paths": [
             {
-              "d": "M 14 8 H 24 V 27 L 39 8 H 51 L 34 28 L 52 46 H 39 L 24 31 V 46 H 14 Z",
+              "d": "M 15 8 H 25 V 28 L 40 16 H 51 L 35 29 L 52 46 H 40 L 25 32 V 46 H 15 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 12 49 Q 32 60 51 49 L 46 46 L 56 47 L 51 56 L 50 52 Q 32 65 11 52 Z",
+              "d": "M 11 49 Q 32 61 51 49 L 46 45.5 Q 54 45.5 58 47.5 Q 54.5 53.5 51 58 L 50 53 Q 32 66 10 52 Z",
               "fill": "#00A8E1"
             }
           ]
