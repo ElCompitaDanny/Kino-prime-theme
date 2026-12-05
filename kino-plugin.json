@@ -1,7 +1,7 @@
 {
   "id": "theme-prime",
   "name": "Prime",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -86,6 +86,14 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#0066CC",
+            "#005BB5",
+            "#026AA7",
+            "#1565C0"
+          ]
+        },
         "shape.cardRadius": {
           "min": 4,
           "max": 16
@@ -194,8 +202,8 @@
         },
         "hero": {
           "stroke": {
-            "width": 1,
-            "color": "#23395D"
+            "width": 1.5,
+            "color": "#2D4A78"
           }
         },
         "progress": {
@@ -219,6 +227,30 @@
           "railItemRadius": 8
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#1A98FF",
+                "#0066CC"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#7CC4FF"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "solid",
+              "color": "#19253B"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#3C527A"
+            }
+          },
           "rail": {
             "fill": {
               "type": "solid",
@@ -257,8 +289,8 @@
           },
           "hero": {
             "stroke": {
-              "width": 1,
-              "color": "#23395D"
+              "width": 1.5,
+              "color": "#2D4A78"
             }
           },
           "cardFocus": {
@@ -314,6 +346,16 @@
               "color": "#3C527A"
             }
           },
+          "navActive": {
+            "fill": {
+              "type": "solid",
+              "color": "#0C2340"
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#00A8E1"
+            }
+          },
           "card": {
             "glow": {
               "color": "#02050A",
@@ -336,7 +378,7 @@
       "logo": {
         "wordmark": {
           "size": [
-            190,
+            192,
             84
           ],
           "paths": [
@@ -361,7 +403,7 @@
               "fill": "textPrimary"
             },
             {
-              "d": "M 22 60 Q 92 78 158 61 L 151 56.5 Q 163 56.5 169 59 Q 164 67 159 73 L 158 66 Q 92 85 20 63 Z",
+              "d": "M 20 60 Q 94 78 160 60 L 152 56.5 Q 164 56 171 58.5 Q 166 66.5 160 73 L 159.5 65.5 Q 94 85 18 63 Z",
               "fill": "#00A8E1"
             }
           ]
@@ -373,11 +415,11 @@
           ],
           "paths": [
             {
-              "d": "M 15 8 H 25 V 28 L 40 16 H 51 L 35 29 L 52 46 H 40 L 25 32 V 46 H 15 Z",
+              "d": "M 14 8 H 24.5 V 28 L 39.5 16 H 51 L 34.5 29 L 52 46 H 39.5 L 24.5 32 V 46 H 14 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 11 49 Q 32 61 51 49 L 46 45.5 Q 54 45.5 58 47.5 Q 54.5 53.5 51 58 L 50 53 Q 32 66 10 52 Z",
+              "d": "M 10 49 Q 32 61 52 49 L 46.5 45.8 Q 54.5 45.5 59 47.5 Q 55 53.5 51.5 58.5 L 50.8 53 Q 32 66.5 9 52 Z",
               "fill": "#00A8E1"
             }
           ]
